@@ -31,7 +31,7 @@ NutriSénégal connecte trois acteurs essentiels autour d'une même boucle de do
 
 ## 🛠️ Technologies utilisées
 
-* **Backend :** Python, Flask / FastAPI, Uvicorn
+* **Backend :** Python, FastAPI, Uvicorn.
 * **Base de données & Cartographie :** SQLite (mode WAL), Folium, GeoJSON
 * **APIs & Services :** Open-Meteo (météo en temps réel), Twilio (passerelle SMS avec mode simulation intégré)
 * **Sécurité :** Authentification par cookies signés, hachage PBKDF2-HMAC-SHA256
