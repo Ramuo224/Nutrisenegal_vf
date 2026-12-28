@@ -4,7 +4,7 @@
 
 🏆 *Projet conçu et développé dans le cadre d'un **Hackathon** en équipe avec **Desmond Batchi**, **Aïda Thiam**, **Jean Fransnel Ebata** et **Ramuo224**.*
 
-👉 **[Tester la démonstration en ligne](https://nutrisenegal-vf-1.onrender.com/)** *
+👉 **[Tester la démonstration en ligne](https://nutrisenegal-vf-1.onrender.com)** *
 
 
 ---
